@@ -1,5 +1,7 @@
 public class B {
-    public void sum(int c, int d){
-        System.out.println("Sum of "+c+" and "+ d);
+
+    int b=1;
+    public void sum(int a,int b){
+        System.out.println(a+b);
     }
 }
