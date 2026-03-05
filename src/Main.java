@@ -12,6 +12,11 @@ public class Main {
         System.out.println("ㅇㅇ4");
         System.out.println("ㅇ56ㅇ");
         System.out.println("ㅇㅇ78");
+        int score=77;
+        String grade=switch (score/10){
+            case 7->"c";
+            default -> throw new ArithmeticException();
+        };
 
         for (int i = 1; i <= 5; i++) {
             //TIP <shortcut actionId="Debug"/>을(를) 눌러 코드 디버그를 시작하세요. 1개의 <icon src="AllIcons.Debugger.Db_set_breakpoint"/> 중단점을 설정해 드렸습니다
